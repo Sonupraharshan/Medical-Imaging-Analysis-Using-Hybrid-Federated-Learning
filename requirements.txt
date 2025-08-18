@@ -3,7 +3,6 @@ pandas
 scikit-learn
 tensorflow
 pennylane
-pennylane-qiskit
 matplotlib
-seaborn
+tabulate
 tqdm
