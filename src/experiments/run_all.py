@@ -8,10 +8,8 @@ from src.preprocessing.partition_data import load_clients_npz
 from src.federated.base_fl import fedavg_train
 from src.federated.cfl_fl import cfl_train
 from src.federated.qfl_fl import qfl_train
-from src.federated.aggregation import average_weights
 from src.utils.visualization import plot_metrics
 from src.utils.metrics import evaluate
-from src.models.dnn_model import build_dnn
 
 if __name__ == "__main__":
     clients = load_clients_npz(CLIENTS_DIR, num_clients=NUM_CLIENTS)

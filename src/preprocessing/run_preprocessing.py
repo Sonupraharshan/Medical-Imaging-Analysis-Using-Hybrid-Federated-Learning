@@ -1,5 +1,3 @@
-import os
-import numpy as np
 from src.config import *
 from src.preprocessing.load_wesad import load_wesad
 from src.preprocessing.feature_selection import select_top_features

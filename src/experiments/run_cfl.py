@@ -3,10 +3,7 @@ from pathlib import Path
 from src.config import *
 from src.preprocessing.partition_data import load_clients_npz
 from src.federated.cfl_fl import cfl_train
-from src.federated.aggregation import average_weights
-from src.models.dnn_model import build_dnn
 from src.utils.visualization import plot_metrics
-from src.utils.metrics import evaluate
 
 if __name__ == "__main__":
     clients = load_clients_npz(CLIENTS_DIR, num_clients=NUM_CLIENTS)
